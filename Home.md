@@ -12,3 +12,14 @@
 # 特性
 * 有java8+环境就行，无需root权限
 * 基于java nio，性能肯定干不过那些个基于c的，go的之类的。不过代理嘛，都是用来干坏事的，需要高性能的话，本项目就不适合你了
+
+# 部署
+## 机器环境
+1. 确保机器环境有java8+
+1. [Release](https://github.com/lvq410/Proxy/releases)里下载zip包，解压
+1. 根据需要调整config/application.yml配置，以及start.sh里的java命令位置等
+1. 执行start.sh即可
+
+## docker
+1. 镜像为 `lvq410/proxy:{version}`
+1. 可参考[Release](https://github.com/lvq410/Proxy/releases)包里的config/application.yml配置文件，通过调整环境变量来调整配置
