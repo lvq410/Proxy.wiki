@@ -17,3 +17,17 @@ socks5:
 - 1080
 ```
 
+## chrome使用代理
+chrome要使用代理需要安装代理类插件，如[Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh)
+
+安装完插件后，配置一个走`C`机器`1080`端口的`socks5`协议的Proxy profile
+
+![image](https://user-images.githubusercontent.com/17873791/172532211-8e8d0edd-69df-487c-ab8f-85264d0d1107.png)
+
+> 这里不用填认证用户账号密码等，本项目也没实现认证功能……
+
+然后插件上选择启用刚配置的Proxy profile，在地址栏里输入最终目标地址`B:8080`，即可访问
+
+![image](https://user-images.githubusercontent.com/17873791/172532487-333420b0-ff32-423c-97ae-73f69aa7e6fa.png)
+
+
