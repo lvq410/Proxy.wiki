@@ -42,4 +42,21 @@ tcp:
 > 见：[windows创建虚拟ip](https://lvt4j.51vip.biz/confluence/display/ITNotes/Windows#heading-%E5%88%9B%E5%BB%BA%E4%B8%8E%E5%88%A0%E9%99%A4%E8%99%9A%E6%8B%9FIP)
 
 # 转发时经由其他代理
-TODO
+默认地，代理服务`C`与`B`是直接连接，但也可以选择再经由一个新的代理服务及代理协议再与目标服务进行连接
+
+这个功能可以看做是代理协议的客户端实现
+
+如果请求者不支持各种代理协议时，可以起个出口走其他代理的tcp反向代理服务，来弥补
+
+配置例
+```
+tcp:
+- port: 33306
+  target: B:3306
+  proxy: socks5://proxy-server:1080
+#  proxy: http://proxy-server:1080
+#  proxy: pws://proxy-server:80
+#  proxy: pwss://proxy-server:443
+```
+
+> 目前仅支持这三种代理协议
